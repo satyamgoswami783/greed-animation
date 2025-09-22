@@ -1,0 +1,54 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: white;
+}
+
+/* App wrapper */
+.app {
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #c1cc2b;
+  text-shadow: 0 0 10px #cdda38, 0 0 20px #d3e138;
+}
+
+/* Grid container */
+.grid {
+  display: grid;
+  grid-template-rows: repeat(15, 25px);
+  grid-template-columns: repeat(20, 25px);
+  gap: 2px;
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.85);
+  box-shadow: 0 0 30px rgba(179, 209, 28, 0.5);
+}
+
+/* Grid cells */
+.cell {
+  width: 25px;
+  height: 25px;
+  border-radius: 4px;
+  background-color: black;
+  transition: all 0.2s ease;
+}
+
+/* Lit cells (wave effect) */
+.cell.lit {
+  background-color: #b5e02b !important;
+  box-shadow: 0 0 8px #b4b718, 0 0 20px #f1f438, 0 0 35px #decb3c;
+  border: 1px solid #b1d821;
+  transform: scale(1.1);
+}
